@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Aleena Manzar</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="icon" href="assets/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+     <header>
+        <nav class="navbar">
+            <div class="logo">AM</div>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+    <main>
+        <section class="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <img src="assets/profilepic.jpg" alt="Profile" class="profile-img" />
+                <div class="about-text">
+                    <p>I am a passionate and detail-oriented Front-End Developer with a strong foundation in HTML, CSS, and JavaScript. My journey into web development began with a deep curiosity about how websites work and a desire to create visually appealing, user-friendly interfaces.</p> <p> I enjoy transforming ideas into fully functional and responsive web pages that offer a smooth user experience across all devices. With a background in problem-solving and a continuous learning mindset, I take pride in writing clean, efficient code and staying up-to-date with the latest web trends and best practices.</p> <p> I have hands-on experience building projects such as landing pages, personal portfolios, and interactive forms. Beyond coding, I’m a strong communicator and team player who values collaboration and feedback. My goal is to contribute to meaningful projects, grow as a developer, and eventually become a full-stack developer capable of handling both front-end and back-end challenges.</p>
+                    <h3>Skills</h3>
+                    <ul class="skills-list">
+                        <li><span>HTML5</span><div class="progress"><div class="bar html"></div></div></li>
+                        <li><span>CSS3</span><div class="progress"><div class="bar css"></div></div></li>
+                        <li><span>JavaScript</span><div class="progress"><div class="bar js"></div></div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Aleena Manzar. All rights reserved.</p>
+        <button id="scroll-top" aria-label="Scroll to top">↑</button>
+    </footer>
+    <script src="assets/script.js"></script>
+     <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      navToggle.classList.toggle('active');
+      navToggle.setAttribute('aria-expanded', navLinks.classList.contains('open'));
+    });
+  });
+</script>
+</body>
+</html>
